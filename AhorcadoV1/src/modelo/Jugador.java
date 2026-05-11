@@ -6,6 +6,7 @@ import java.util.ArrayList;
 //clase > es el molde para despues crear objetos
 public class Jugador {
 	
+	system.out.println("Hola MUndo");
 	//atributos > caracteristicas que definen a un objeto
 	private String nombre;
 	private int puntuacion;
