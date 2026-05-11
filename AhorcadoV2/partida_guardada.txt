@@ -1,0 +1,6 @@
+luis,0
+miguel,0
+JUGADOR_1
+hola
+1
+h
